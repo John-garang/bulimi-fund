@@ -8838,6 +8838,7 @@ img.about-story-photo {
 @media (max-width: 640px) {
   .hero-slider {
     display: grid;
+    align-items: stretch;
 
     height: auto;
     min-height: 0;
