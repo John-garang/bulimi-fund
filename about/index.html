@@ -19,17 +19,153 @@
  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "AboutPage",
-    "name": "About Bulimi",
-    "url": "https://bulimifund.com/about",
-    "description": "Bulimi is a Ugandan social enterprise introducing organized cocoa production in new cocoa-growing areas, beginning in Kyenjojo District.",
-    "breadcrumb": {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://bulimifund.com/" },
-        { "@type": "ListItem", "position": 2, "name": "About Us", "item": "https://bulimifund.com/about" }
-      ]
-    }
+    "@graph": [
+      {
+        "@type": "AboutPage",
+        "name": "About Bulimi",
+        "url": "https://bulimifund.com/about",
+        "description": "Bulimi is a Ugandan social enterprise introducing organized cocoa production in new cocoa-growing areas, beginning in Kyenjojo District.",
+        "breadcrumb": {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://bulimifund.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About Us",
+              "item": "https://bulimifund.com/about"
+            }
+          ]
+        },
+        "@id": "https://bulimifund.com/about#webpage",
+        "about": {
+          "@id": "https://bulimifund.com/#organization"
+        },
+        "mainEntity": {
+          "@id": "https://bulimifund.com/#organization"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://bulimifund.com/#organization",
+        "name": "Bulimi",
+        "url": "https://bulimifund.com",
+        "logo": "https://bulimifund.com/assets/logos/logo-landscape.png",
+        "description": "Bulimi is a Ugandan social enterprise that helps smallholder farmers establish productive cocoa farms and reach better markets through training, quality seedlings, extension services and organized aggregation.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "UG",
+          "addressRegion": "Kyenjojo District"
+        },
+        "sameAs": [
+          "https://www.linkedin.com/company/bulimifund",
+          "https://www.instagram.com/bulimifund/",
+          "https://x.com/bulimifund"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://bulimifund.com/contact"
+        },
+        "founder": {
+          "@id": "https://bulimifund.com/about#richard-mbusa"
+        },
+        "employee": [
+          {
+            "@id": "https://bulimifund.com/about#richard-mbusa"
+          },
+          {
+            "@id": "https://bulimifund.com/about#john-ngor-deng-garang"
+          },
+          {
+            "@id": "https://bulimifund.com/about#rebecca-adyao"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://bulimifund.com/about#richard-mbusa",
+        "name": "Richard Mbusa",
+        "jobTitle": "CEO & Founder",
+        "description": "Richard Mbusa is the CEO and Founder of Bulimi, a Ugandan social enterprise working with cocoa farmers.",
+        "url": "https://bulimifund.com/about#richard-mbusa",
+        "image": "https://bulimifund.com/assets/images/richard-mbusa-bulimi-co-ounder.jpg",
+        "worksFor": {
+          "@id": "https://bulimifund.com/#organization"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Uganda Management Institute"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/richard-mbusa-4592b1141/"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://bulimifund.com/about#john-ngor-deng-garang",
+        "name": "John Ngor Deng Garang",
+        "alternateName": "John Garang",
+        "jobTitle": "Chief Commercial Officer",
+        "description": "John Ngor Deng Garang is the Chief Commercial Officer of Bulimi, a Ugandan social enterprise working with cocoa farmers.",
+        "url": "https://johngarang.com/",
+        "image": "https://bulimifund.com/assets/images/john-ngor-deng-garang-bulimi-chief_commercial_officer.png",
+        "worksFor": {
+          "@id": "https://bulimifund.com/#organization"
+        },
+        "mainEntityOfPage": "https://bulimifund.com/about#john-ngor-deng-garang",
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "African Leadership University"
+          }
+        ],
+        "affiliation": {
+          "@type": "CollegeOrUniversity",
+          "name": "Sciences Po"
+        },
+        "sameAs": [
+          "https://johngarang.com/",
+          "https://www.linkedin.com/in/j-garang/",
+          "https://x.com/John_Ngor_Deng",
+          "https://www.instagram.com/johngarang.official/",
+          "https://www.facebook.com/ngor.johngarang",
+          "https://medium.com/@j.garang"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://bulimifund.com/about#rebecca-adyao",
+        "name": "Rebecca Adyao",
+        "jobTitle": "Head of Partnerships & Fundraising",
+        "description": "Rebecca Adyao is the Head of Partnerships and Fundraising at Bulimi, a Ugandan social enterprise working with cocoa farmers.",
+        "url": "https://bulimifund.com/about#rebecca-adyao",
+        "image": "https://bulimifund.com/assets/images/rebecca-adyao-head-partnerships-fundraising.jpg",
+        "worksFor": {
+          "@id": "https://bulimifund.com/#organization"
+        },
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Victoria University"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Makerere University"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/in/adyao-rebecca-29551a252/"
+        ]
+      }
+    ]
   }
   </script>
  <link rel="stylesheet" href="/assets/style.css" />
@@ -194,7 +330,7 @@
     <div class="team-grid team-grid--leadership">
 
       <!-- Richard Mbusa -->
-      <div class="team-card">
+      <div class="team-card" id="richard-mbusa">
 
         <div class="team-photo">
           <img
@@ -243,20 +379,20 @@
 
       
 
-      <!-- John Garang -->
-      <div class="team-card">
+      <!-- John Ngor Deng Garang -->
+      <div class="team-card" id="john-ngor-deng-garang">
 
         <div class="team-photo">
           <img
             src="/assets/images/john-ngor-deng-garang-bulimi-chief_commercial_officer.png"
-            alt="John Garang – Chief Commercial Officer, Bulimi"
+            alt="John Ngor Deng Garang – Chief Commercial Officer, Bulimi"
             style="object-position:top;"
           />
         </div>
 
         <div class="team-info">
 
-          <h3>John Garang</h3>
+          <h3>John Ngor Deng Garang</h3>
 
           <span class="team-role">
             Chief Commercial Officer
@@ -289,11 +425,33 @@
             LinkedIn
           </a>
 
+          <a
+            class="team-linkedin team-website"
+            href="https://johngarang.com/"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 0 20M12 2a15.3 15.3 0 0 0 0 20"/>
+            </svg>
+            Website
+          </a>
+
         </div>
       </div>
 
       <!-- Rebecca Adyao -->
-      <div class="team-card">
+      <div class="team-card" id="rebecca-adyao">
 
         <div class="team-photo">
           <img
@@ -426,7 +584,7 @@
  </div>
  </div>
  <div class="footer-bottom">
- <span>&copy; 2026 Bulimi. All rights reserved.</span><span class="footer-credit"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity:.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Built &amp; designed by <a href="https://johngarang.com/services" target="_blank" rel="noopener noreferrer"><strong>John Garang</strong> and <a class="footer-credit-link" href="https://gracenakiyemba.netlify.app/" target="_blank" rel="noopener noreferrer">Grace Nakiyemba</a></a></span>
+ <span>&copy; 2026 Bulimi. All rights reserved.</span><span class="footer-credit"><svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="opacity:.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg> Built &amp; designed by <a href="https://johngarang.com/services" target="_blank" rel="noopener noreferrer"><strong>John Ngor Deng Garang</strong></a> and <a class="footer-credit-link" href="https://gracenakiyemba.netlify.app/" target="_blank" rel="noopener noreferrer">Grace Nakiyemba</a></span>
  <div class="footer-bottom-links">
  <a href="/privacy">Privacy</a>
  <a href="/terms">Terms</a>
