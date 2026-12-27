@@ -8,7 +8,7 @@
   --white:  #ffffff;
   --text:   #1a1a1a;
   --muted:  #555;
-  --radius: 8px;
+  --radius: 0;
   --shadow: 0 2px 16px rgba(0,0,0,.10);
   --transition: .25s ease;
 }
@@ -35,7 +35,7 @@ section { padding: 5rem 0; }
 .btn {
   display: inline-block;
   padding: .75rem 1.75rem;
-  border-radius: var(--radius);
+  border-radius: 0;
   font-weight: 600;
   font-size: .95rem;
   cursor: pointer;
@@ -133,14 +133,14 @@ section { padding: 5rem 0; }
 }
 .dropdown-menu ul, .dropdown-menu { list-style: none; }
 .dropdown-menu a { display: block; padding: .8rem 1.25rem; font-size: 1rem; color: var(--text); white-space: nowrap; transition: background var(--transition), color var(--transition); background: var(--white); }
-.dropdown-menu li:first-child a { border-radius: var(--radius) var(--radius) 0 0; }
-.dropdown-menu li:last-child a { border-radius: 0 0 var(--radius) var(--radius); }
-.dropdown-menu { box-shadow: var(--shadow); border-radius: var(--radius); overflow: visible; }
+.dropdown-menu li:first-child a { border-radius: 0; }
+.dropdown-menu li:last-child a { border-radius: 0; }
+.dropdown-menu { box-shadow: var(--shadow); border-radius: 0; overflow: visible; }
 .dropdown-menu a:hover { background: var(--cream); color: var(--green); }
 .nav-dropdown:hover .dropdown-menu,
 .nav-dropdown.open .dropdown-menu { display: block; }
 .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: .25rem; }
-.hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: var(--transition); }
+.hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 0; transition: var(--transition); }
 
 /* ===== HERO ===== */
 .hero {
@@ -159,7 +159,7 @@ section { padding: 5rem 0; }
 }
 .hero .container { position: relative; z-index: 1; }
 .hero-content { max-width: 680px; }
-.hero-tag { display: inline-block; background: rgba(255,255,255,.15); color: var(--gold); padding: .3rem .9rem; border-radius: 20px; font-size: .85rem; font-weight: 600; margin-bottom: 1.25rem; letter-spacing: .05em; text-transform: uppercase; }
+.hero-tag { display: inline-block; background: rgba(255,255,255,.15); color: var(--gold); padding: .3rem .9rem; border-radius: 0; font-size: .85rem; font-weight: 600; margin-bottom: 1.25rem; letter-spacing: .05em; text-transform: uppercase; }
 .hero h1 { color: var(--white); margin-bottom: 1.25rem; }
 .hero p { color: rgba(255,255,255,.85); font-size: 1.1rem; margin-bottom: 2rem; }
 .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
@@ -179,7 +179,7 @@ section { padding: 5rem 0; }
 .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
 .service-card {
   background: var(--cream);
-  border-radius: var(--radius);
+  border-radius: 0;
   padding: 2rem;
   border-left: 4px solid var(--lime);
   transition: transform var(--transition), box-shadow var(--transition);
@@ -214,7 +214,7 @@ section { padding: 5rem 0; }
 .donate-section { background: var(--cream); }
 .donate-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
 .donate-ways { display: grid; gap: 1rem; margin-top: 1.5rem; }
-.donate-way { background: var(--white); border-radius: var(--radius); padding: 1.25rem 1.5rem; border-left: 4px solid var(--gold); }
+.donate-way { background: var(--white); border-radius: 0; padding: 1.25rem 1.5rem; border-left: 4px solid var(--gold); }
 .donate-way h3 { color: var(--brown); margin-bottom: .25rem; font-size: 1rem; }
 .donate-way p { font-size: .9rem; margin: 0; }
 
@@ -228,7 +228,7 @@ form { display: grid; gap: 1rem; }
 .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 input, select, textarea {
   width: 100%; padding: .75rem 1rem;
-  border: 1.5px solid #ddd; border-radius: var(--radius);
+  border: 1.5px solid #ddd; border-radius: 0;
   font-size: .95rem; font-family: inherit;
   transition: border-color var(--transition);
   background: var(--white);
@@ -241,7 +241,7 @@ textarea { resize: vertical; min-height: 120px; }
 /* ===== FAQ ===== */
 .faq-section { background: var(--cream); }
 .faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.faq-item { background: var(--white); border-radius: var(--radius); padding: 1.5rem; }
+.faq-item { background: var(--white); border-radius: 0; padding: 1.5rem; }
 .faq-item h3 { color: var(--green); font-size: 1rem; margin-bottom: .5rem; }
 .faq-item p { font-size: .9rem; margin: 0; }
 
@@ -250,13 +250,13 @@ textarea { resize: vertical; min-height: 120px; }
 .partner-section .section-title { color: var(--gold); }
 .partner-section p { color: rgba(255,255,255,.85); }
 .partner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; margin-top: 3rem; }
-.partner-card { background: rgba(255,255,255,.08); border-radius: var(--radius); padding: 1.5rem; border-top: 3px solid var(--gold); }
+.partner-card { background: rgba(255,255,255,.08); border-radius: 0; padding: 1.5rem; border-top: 3px solid var(--gold); }
 .partner-card h3 { color: var(--gold); margin-bottom: .5rem; font-size: 1rem; }
 .partner-card p { color: rgba(255,255,255,.75); font-size: .9rem; margin: 0; }
 
 /* ===== NEWS SECTION ===== */
 .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-.news-card { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform var(--transition); }
+.news-card { border-radius: 0; overflow: hidden; box-shadow: var(--shadow); transition: transform var(--transition); }
 .news-card:hover { transform: translateY(-4px); }
 .news-card-img { height: 180px; background: #e8ede8; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .news-card-img span { color: rgba(255,255,255,.3); font-size: 3rem; }
@@ -288,8 +288,8 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
 .footer-col ul a:hover { color: var(--gold); }
 .footer-newsletter { margin-top: 1rem; }
 .footer-newsletter form { display: flex; flex-direction: column; gap: .5rem; }
-.footer-newsletter input { width: 100%; padding: .6rem .9rem; border-radius: var(--radius); border: none; font-size: .88rem; }
-.footer-newsletter button { background: var(--green); color: var(--white); border: none; padding: .6rem 1rem; border-radius: var(--radius); cursor: pointer; font-size: .88rem; font-weight: 600; white-space: nowrap; }
+.footer-newsletter input { width: 100%; padding: .6rem .9rem; border-radius: 0; border: none; font-size: .88rem; }
+.footer-newsletter button { background: var(--green); color: var(--white); border: none; padding: .6rem 1rem; border-radius: 0; cursor: pointer; font-size: .88rem; font-weight: 600; white-space: nowrap; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.1); padding-top: 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: .82rem; }
 .footer-credit { display: flex; align-items: center; gap: .35rem; color: rgba(255,255,255,.4); font-size: .78rem; }
 .footer-credit a { color: rgba(255,255,255,.55); text-decoration: none; }
@@ -311,7 +311,7 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
   flex-shrink: 0;
   width: 34px; height: 34px;
   padding: 8px;
-  border-radius: 8px;
+  border-radius: 0;
   background: rgba(255,255,255,.1);
   display: block;
   transition: background var(--transition), transform var(--transition);
@@ -364,7 +364,7 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
 .team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
 .team-card {
   background: var(--white);
-  border-radius: var(--radius);
+  border-radius: 0;
   overflow: hidden;
   box-shadow: var(--shadow);
   display: flex;
@@ -397,7 +397,7 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
 }
 .popup-overlay.active { display: flex; }
 .popup-box {
-  background: var(--white); border-radius: var(--radius);
+  background: var(--white); border-radius: 0;
   padding: 2.5rem 2rem; max-width: 400px; width: 90%;
   text-align: center; box-shadow: 0 8px 40px rgba(0,0,0,.2);
   position: relative; animation: popIn .25s ease;
@@ -435,7 +435,7 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
 .nav-lang { display: flex; align-items: center; }
 .lang-toggle {
   display: flex; align-items: center; gap: .35rem;
-  background: none; border: 1.5px solid var(--lime); border-radius: 20px;
+  background: none; border: 1.5px solid var(--lime); border-radius: 0;
   padding: .3rem .8rem; cursor: pointer; font-size: .85rem;
   font-weight: 600; color: var(--green); transition: var(--transition);
 }
@@ -443,20 +443,20 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
 
 /* ===== GALLERY ===== */
 .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-.gallery-item { position: relative; overflow: hidden; border-radius: var(--radius); cursor: pointer; display: block; background: #e8ede8; aspect-ratio: 4/3; }
+.gallery-item { position: relative; overflow: hidden; border-radius: 0; cursor: pointer; display: block; background: #e8ede8; aspect-ratio: 4/3; }
 .gallery-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .4s ease; }
 .gallery-item:hover img { transform: scale(1.05); }
 .gallery-caption { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,.55); color: #fff; font-size: .78rem; padding: .4rem .75rem; opacity: 0; transition: opacity var(--transition); }
 .gallery-item:hover .gallery-caption { opacity: 1; }
 .lightbox { display: none; position: fixed; inset: 0; z-index: 4000; background: rgba(0,0,0,.92); align-items: center; justify-content: center; }
 .lightbox.active { display: flex; }
-.lightbox img { max-width: 90vw; max-height: 90vh; border-radius: var(--radius); }
+.lightbox img { max-width: 90vw; max-height: 90vh; border-radius: 0; }
 .lightbox-close { position: absolute; top: 1.25rem; right: 1.5rem; background: none; border: none; color: #fff; font-size: 2rem; cursor: pointer; line-height: 1; }
 .closing-cta { background: var(--green); }
 .closing-cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
 .closing-cta h2 { color: var(--white); }
 .closing-cta p { color: rgba(255,255,255,.8); }
-.btn-solid { background: var(--white); color: var(--green); font-weight: 700; padding: .75rem 1.75rem; border-radius: var(--radius); display: inline-block; transition: var(--transition); }
+.btn-solid { background: var(--white); color: var(--green); font-weight: 700; padding: .75rem 1.75rem; border-radius: 0; display: inline-block; transition: var(--transition); }
 .btn-solid:hover { background: var(--gold); color: var(--brown); }
 .bg-paper { background: var(--cream); }
 
@@ -653,7 +653,7 @@ footer { background: #111; color: rgba(255,255,255,.75); padding: 4rem 0 2rem; }
     padding: .95rem 1.55rem;
     font-size: 1.15rem;
     font-weight: 700;
-    border-radius: 8px;
+    border-radius: 0;
   }
 
   .dropdown-menu a {
@@ -1850,7 +1850,7 @@ picture {
   object-fit: cover;
   object-position: center;
 
-  border-radius: var(--radius);
+  border-radius: 0;
 }
 
 
@@ -2309,7 +2309,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .12);
 
-  border-radius: 20px !important;
+  border-radius: 0 !important;
 
   box-shadow:
     0 12px 32px
@@ -2366,7 +2366,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 10px;
+  border-radius: 0;
 }
 
 .farmer-package-icon svg {
@@ -2391,7 +2391,7 @@ picture {
   object-fit: cover;
   object-position: center 64%;
 
-  border-radius: 16px;
+  border-radius: 0;
 
   box-shadow:
     0 10px 30px
@@ -2414,7 +2414,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .12);
 
-  border-radius: 17px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 24px
@@ -2491,7 +2491,7 @@ picture {
   background:
     rgba(42, 96, 60, .08);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .farmer-process-icon svg {
@@ -2524,7 +2524,7 @@ picture {
   .farmer-package-card {
     padding: 1.5rem !important;
 
-    border-radius: 16px !important;
+    border-radius: 0 !important;
   }
 
   .farmer-package-item {
@@ -2594,7 +2594,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .10);
 
-  border-radius: 14px;
+  border-radius: 0;
 
   transition:
     transform .2s ease,
@@ -2635,7 +2635,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .farmer-eligibility-icon svg {
@@ -2663,7 +2663,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .12);
 
-  border-radius: 22px;
+  border-radius: 0;
 
   box-shadow:
     0 16px 40px
@@ -2696,7 +2696,7 @@ picture {
   color: #fff;
   background: var(--green);
 
-  border-radius: 16px;
+  border-radius: 0;
 }
 
 .farmer-package-header-icon svg {
@@ -2770,7 +2770,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .farmer-package-icon svg {
@@ -2809,7 +2809,7 @@ picture {
 
   overflow: hidden;
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 14px 34px
@@ -2854,7 +2854,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .11);
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 24px
@@ -2930,7 +2930,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .farmer-process-icon svg {
@@ -2981,7 +2981,7 @@ picture {
   .farmer-package-card {
     padding: 1.5rem;
 
-    border-radius: 18px;
+    border-radius: 0;
   }
 
   .farmer-package-header-icon {
@@ -3135,7 +3135,7 @@ picture {
 
   overflow: hidden;
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 16px 42px
@@ -3219,7 +3219,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .farmer-eligibility-icon svg {
@@ -3279,7 +3279,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .10);
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 25px
@@ -3341,7 +3341,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .farmer-package-service-icon svg {
@@ -3490,7 +3490,7 @@ picture {
   flex-direction: column;
   align-items: flex-start;
 
-  border-radius: 18px;
+  border-radius: 0;
 }
 
 /* Centre the final three cards */
@@ -3560,7 +3560,7 @@ picture {
 
   margin-bottom: 1.3rem;
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .farmer-package-service-icon svg {
@@ -3650,7 +3650,7 @@ picture {
 .farmer-process-visual {
   max-width: 100%;
   margin-bottom: 2rem;
-  border-radius: 20px;
+  border-radius: 0;
   overflow: hidden;
 }
 
@@ -3772,7 +3772,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .10);
 
-  border-radius: 14px;
+  border-radius: 0;
 
   transition:
     color .22s ease,
@@ -3832,7 +3832,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .home-value-icon svg {
@@ -3920,7 +3920,7 @@ picture {
 
   color: var(--white);
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 12px 32px
@@ -3952,7 +3952,7 @@ picture {
     1px solid
     rgba(255, 255, 255, .14);
 
-  border-radius: 16px;
+  border-radius: 0;
 }
 
 .about-purpose-icon svg {
@@ -4020,7 +4020,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .10);
 
-  border-radius: 14px;
+  border-radius: 0;
 
   transition:
     color .22s ease,
@@ -4081,7 +4081,7 @@ picture {
     4px solid
     var(--lime);
 
-  border-radius: 16px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 22px
@@ -4101,7 +4101,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .about-promise-icon svg {
@@ -4253,7 +4253,7 @@ picture {
     center 36% !important;
 
   border-radius:
-    18px !important;
+    0 !important;
 
   box-shadow:
     0 14px 34px
@@ -4311,7 +4311,7 @@ picture {
     var(--lime);
 
   border-radius:
-    18px !important;
+    0 !important;
 
   box-shadow:
     0 18px 42px
@@ -4357,7 +4357,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 11px;
+  border-radius: 0;
 }
 
 .about-snapshot-heading-icon svg {
@@ -4427,7 +4427,7 @@ picture {
   background:
     rgba(42, 96, 60, .08);
 
-  border-radius: 9px;
+  border-radius: 0;
 }
 
 .about-location-heading-icon svg {
@@ -4504,7 +4504,7 @@ picture {
     aspect-ratio: 4 / 3;
 
     border-radius:
-      14px !important;
+      0 !important;
   }
 
   .about-story-container > div > div:last-child {
@@ -4512,7 +4512,7 @@ picture {
       1.5rem !important;
 
     border-radius:
-      14px !important;
+      0 !important;
   }
 
 }
@@ -4551,7 +4551,7 @@ picture {
 
   overflow: hidden;
 
-  border-radius: 22px;
+  border-radius: 0;
 
   box-shadow:
     0 18px 42px
@@ -4632,7 +4632,7 @@ picture {
     1px solid
     rgba(255, 255, 255, .15);
 
-  border-radius: 16px;
+  border-radius: 0;
 }
 
 .about-purpose-icon svg {
@@ -4696,7 +4696,7 @@ picture {
     padding:
       1.7rem !important;
 
-    border-radius: 17px;
+    border-radius: 0;
   }
 
   .about-purpose-icon {
@@ -4777,7 +4777,7 @@ picture {
     3px solid
     rgba(103, 156, 63, .75);
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 10px 28px
@@ -4823,7 +4823,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .08);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .about-value-icon svg {
@@ -4891,7 +4891,7 @@ picture {
 
     padding: 1.5rem;
 
-    border-radius: 15px;
+    border-radius: 0;
   }
 
   .about-values-grid .about-value-card h3 {
@@ -5078,7 +5078,7 @@ picture {
     3px solid
     var(--lime);
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 10px 28px
@@ -5124,7 +5124,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .about-values-grid .about-value-icon svg {
@@ -5191,7 +5191,7 @@ picture {
 
     padding: 1.5rem;
 
-    border-radius: 15px;
+    border-radius: 0;
   }
 
   .about-values-grid .about-value-card h3 {
@@ -5252,7 +5252,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .08);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .market-expectation-icon {
@@ -5268,7 +5268,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 .market-expectation-icon svg {
@@ -5323,7 +5323,7 @@ picture {
     3px solid
     var(--lime);
 
-  border-radius: 15px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 22px
@@ -5343,7 +5343,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .market-quality-icon svg {
@@ -5496,7 +5496,7 @@ picture {
     1px solid
     rgba(70, 86, 55, .10);
 
-  border-radius: 22px;
+  border-radius: 0;
 
   box-shadow:
     0 18px 50px
@@ -5531,7 +5531,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .10);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .market-expectations-heading-icon svg {
@@ -5597,7 +5597,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 13px;
+  border-radius: 0;
 
   transition:
     transform .2s ease,
@@ -5630,7 +5630,7 @@ picture {
   background:
     rgba(42, 96, 60, .08);
 
-  border-radius: 11px;
+  border-radius: 0;
 }
 
 .market-expectation-icon svg {
@@ -5680,7 +5680,7 @@ picture {
 
   background: var(--green);
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 18px 44px
@@ -5789,7 +5789,7 @@ picture {
     background:
       rgba(255, 255, 255, .06);
 
-    border-radius: 13px;
+    border-radius: 0;
   }
 
   .market-flow-step:last-of-type {
@@ -5818,7 +5818,7 @@ picture {
   .market-expectations-panel {
     padding: 1.2rem;
 
-    border-radius: 17px;
+    border-radius: 0;
   }
 
   .market-buying-flow {
@@ -5898,7 +5898,7 @@ picture {
     4px solid
     var(--gold);
 
-  border-radius: 15px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 24px
@@ -6050,7 +6050,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 15px;
+  border-radius: 0;
 }
 
 .contact-detail-icon {
@@ -6066,7 +6066,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .contact-detail-icon svg {
@@ -6119,7 +6119,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 16px 42px
@@ -6156,7 +6156,7 @@ picture {
   .contact-form-panel {
     padding: 1.25rem;
 
-    border-radius: 16px;
+    border-radius: 0;
   }
 
   .contact-detail-item {
@@ -6251,7 +6251,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 14px 36px
@@ -6283,7 +6283,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .donate-impact-heading-icon svg {
@@ -6429,7 +6429,7 @@ picture {
     3px solid
     var(--gold);
 
-  border-radius: 16px;
+  border-radius: 0;
 
   box-shadow:
     0 10px 26px
@@ -6451,7 +6451,7 @@ picture {
   background:
     rgba(42, 96, 60, .08);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .donate-way-icon svg {
@@ -6497,7 +6497,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 24px;
+  border-radius: 0;
 
   box-shadow:
     0 18px 50px
@@ -6539,7 +6539,7 @@ picture {
       #316d43
     );
 
-  border-radius: 19px;
+  border-radius: 0;
 }
 
 .airtel-badge {
@@ -6648,7 +6648,7 @@ picture {
 
   border: 0;
 
-  border-radius: 10px;
+  border-radius: 0;
 
   cursor: pointer;
 
@@ -6705,7 +6705,7 @@ picture {
 
   background: var(--cream);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .donate-step-number {
@@ -6769,7 +6769,7 @@ picture {
     4px solid
     var(--gold);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .donation-security-icon {
@@ -6870,7 +6870,7 @@ picture {
   .donate-payment-section {
     padding: 1.2rem;
 
-    border-radius: 18px;
+    border-radius: 0;
   }
 
   .donate-merchant-panel {
@@ -6911,7 +6911,7 @@ picture {
 
   background: var(--white);
 
-  border-radius: 12px;
+  border-radius: 0;
 
   box-shadow:
     0 6px 18px
@@ -6959,7 +6959,7 @@ picture {
 
   overflow: hidden;
 
-  border-radius: 16px;
+  border-radius: 0;
 
   box-shadow:
     0 8px 22px
@@ -6983,7 +6983,7 @@ picture {
 
     margin-bottom: 1.4rem;
 
-    border-radius: 14px;
+    border-radius: 0;
   }
 }
 
@@ -7072,7 +7072,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .09);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .careers-opening-summary strong,
@@ -7116,7 +7116,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .10);
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 12px 30px
@@ -7300,7 +7300,7 @@ picture {
 
   background: var(--cream);
 
-  border-radius: 14px;
+  border-radius: 0;
 }
 
 .career-detail-block h4 {
@@ -7389,7 +7389,7 @@ picture {
 
   background: var(--cream);
 
-  border-radius: 16px;
+  border-radius: 0;
 }
 
 .career-principle-icon {
@@ -7408,7 +7408,7 @@ picture {
   background:
     rgba(42, 96, 60, .09);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .career-principle-icon svg {
@@ -7503,7 +7503,7 @@ picture {
 
   background: var(--white);
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 14px 34px
@@ -7594,7 +7594,7 @@ picture {
     4px solid
     var(--gold);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .career-recruitment-warning > svg {
@@ -7739,7 +7739,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .08);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .career-role-icon svg {
@@ -7809,7 +7809,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .08);
 
-  border-radius: 13px;
+  border-radius: 0;
 }
 
 .career-value-icon svg {
@@ -7983,7 +7983,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .08);
 
-  border-radius: 20px;
+  border-radius: 0;
 
   box-shadow:
     0 14px 34px
@@ -8121,7 +8121,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .06);
 
-  border-radius: 12px;
+  border-radius: 0;
 }
 
 
@@ -8268,7 +8268,7 @@ picture {
     1px solid
     rgba(42, 96, 60, .08);
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 10px 26px
@@ -8400,7 +8400,7 @@ picture {
   .home-values-panel {
     padding: 1.6rem;
 
-    border-radius: 16px;
+    border-radius: 0;
   }
 
 
@@ -8474,7 +8474,7 @@ picture {
   object-fit: cover;
   object-position: center 82%;
 
-  border-radius: 18px;
+  border-radius: 0;
 
   box-shadow:
     0 14px 34px
@@ -8485,7 +8485,7 @@ picture {
   .farmer-process-image {
     height: 240px;
     object-position: center 80%;
-    border-radius: 14px;
+    border-radius: 0;
   }
 }
 
@@ -8523,7 +8523,7 @@ picture {
   object-fit: cover;
   object-position: center 12%;
   display: block;
-  border-radius: 20px;
+  border-radius: 0;
 }
 
 @media (max-width: 768px) {
@@ -8560,7 +8560,7 @@ img.about-story-photo {
     1.8rem !important;
 
   border-radius:
-    18px !important;
+    0 !important;
 }
 
 
@@ -8774,3 +8774,201 @@ img.about-story-photo {
 }
 
 /* ===== STARTUP.TALK PARTNER END ===== */
+
+/* ===== IMAGES AND BOXES CLEAN-UP START ===== */
+
+/* ---- Labels: square, like the boxes ---- */
+.career-job-category,
+.career-job-count {
+  border-radius: 0;
+}
+
+/* ---- Boxes: no outline and no coloured edge line ---- */
+.service-card,
+.home-service-card,
+.home-story-copy,
+.home-values-panel,
+.home-partner-card,
+.about-story-container > div > div:last-child,
+.about-value-card,
+.about-promise-card,
+.farmer-package-service,
+.farmer-process-card,
+.market-expectations-panel,
+.market-expectation-item,
+.market-quality-item,
+.market-pricing-note,
+.partner-card,
+.donate-impact-panel,
+.donate-way-card,
+.donate-payment-section,
+.donation-security-note,
+.career-job-card,
+.career-value-card,
+.career-recruitment-warning,
+.contact-detail-item,
+.contact-form-panel,
+.home-service-icon,
+.home-value-icon,
+.about-purpose-icon,
+.about-value-icon,
+.market-expectations-heading-icon,
+.career-role-icon,
+.career-value-icon {
+  border: 0 !important;
+}
+
+.farmer-package-service::after,
+.farmer-process-card::after {
+  display: none !important;
+}
+
+/* ---- Home slider: the photo fills its slide, without zooming ---- */
+.hero-slider .hero-slide-image,
+.hero-slider .hero-slide.active .hero-slide-image {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  transform: none;
+}
+
+/* Phones: the whole photo first, then the text below it */
+@media (max-width: 640px) {
+  .hero-slider {
+    display: grid;
+    align-items: stretch;
+
+    height: auto;
+    min-height: 0;
+  }
+
+  .hero-slider .hero-slide {
+    position: relative;
+    inset: auto;
+
+    grid-area: 1 / 1;
+
+    display: block;
+
+    height: auto;
+  }
+
+  .hero-slider .hero-slide-image,
+  .hero-slider .hero-slide.active .hero-slide-image {
+    position: static;
+
+    height: auto;
+
+    aspect-ratio: 3 / 2;
+
+    filter: none;
+  }
+
+  .hero-slider .hero-slide-overlay {
+    display: none;
+  }
+
+  .hero-slider .hero-slide .container {
+    height: auto;
+
+    padding-top: 1.75rem;
+    padding-bottom: 4.5rem;
+  }
+}
+
+/* ---- Page headers: photo at its own shape on the right ---- */
+@media (min-width: 701px) {
+  .page-hero > img {
+    left: auto !important;
+    right: 0 !important;
+
+    width: 56% !important;
+
+    opacity: .6 !important;
+
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 55%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 55%);
+  }
+}
+
+/* ---- Wide photos inside pages ---- */
+.wide-photo {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  aspect-ratio: 16 / 9;
+
+  margin-bottom: 2rem;
+
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+@media (max-width: 700px) {
+  .wide-photo {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+/* ---- About story portrait ---- */
+.about-story-container > div > div:first-child img.about-story-photo {
+  max-height: none !important;
+}
+
+/* ---- News cards: keep faces and plants in view ---- */
+.news-card-img {
+  height: auto;
+
+  aspect-ratio: 4 / 3;
+}
+
+.news-card-img img {
+  object-position: center 25% !important;
+}
+
+/* ---- Page header text lines up with the page, clear of the photo ---- */
+.page-hero > .container {
+  width: 100%;
+}
+
+/* ---- A site-wide rule pushes repeated items down; not wanted here ---- */
+.hero-slider .hero-slide,
+.home-values-grid .home-value-item {
+  margin-top: 0 !important;
+}
+
+/* ---- White boxes on a white page need a ground of their own ---- */
+.about-value-card {
+  background: var(--cream) !important;
+
+  box-shadow: none !important;
+}
+
+/* ---- Logo keeps its true shape ---- */
+.navbar-logo img,
+.footer img[src*="logo-bulimi"],
+footer img[src*="logo-bulimi"] {
+  object-fit: contain;
+  object-position: left center;
+}
+
+/* ---- Gallery and team photos fill their frames ---- */
+.gallery-item img,
+.team-photo img {
+  height: 100% !important;
+}
+
+.team-photo img {
+  object-position: center top;
+}
+
+/* ---- News cards on very narrow phones ---- */
+.news-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+}
+
+/* ===== IMAGES AND BOXES CLEAN-UP END ===== */
