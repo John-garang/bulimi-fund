@@ -8972,3 +8972,32 @@ footer img[src*="logo-bulimi"] {
 }
 
 /* ===== IMAGES AND BOXES CLEAN-UP END ===== */
+
+/* ===== TEAM PROFILE LINKS START ===== */
+
+.team-grid--leadership .team-card {
+  scroll-margin-top: 110px;
+}
+
+.team-grid--leadership .team-linkedin.team-website {
+  margin-top: 0 !important;
+  padding-top: .5rem !important;
+
+  color: var(--green);
+}
+
+/* Footer credit reads as one line of text on phones */
+@media (max-width: 700px) {
+  .footer-bottom .footer-credit {
+    display: block;
+
+    line-height: 1.7;
+  }
+
+  .footer-bottom .footer-credit svg,
+  .footer-bottom .footer-credit a {
+    display: inline;
+  }
+}
+
+/* ===== TEAM PROFILE LINKS END ===== */
