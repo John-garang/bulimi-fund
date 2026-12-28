@@ -9001,3 +9001,36 @@ footer img[src*="logo-bulimi"] {
 }
 
 /* ===== TEAM PROFILE LINKS END ===== */
+
+/* ===== PARTNER BADGE LINK START ===== */
+
+/* The whole card opens the link, not only the badge */
+.home-partner-card:has(.home-partner-link) {
+  position: relative;
+}
+
+.home-partner-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+}
+
+.home-partner-link::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+}
+
+.home-partner-link:focus-visible {
+  outline: none;
+}
+
+.home-partner-link:focus-visible::after {
+  outline: 3px solid var(--green);
+  outline-offset: 3px;
+}
+
+/* ===== PARTNER BADGE LINK END ===== */
