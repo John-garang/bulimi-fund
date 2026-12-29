@@ -9,7 +9,8 @@
   const setMenu = open => {
     nav.classList.toggle('open', open);
     menuBtn.setAttribute('aria-expanded', open);
-    menuBtn.textContent = open ? 'Close' : 'Menu';
+    menuBtn.setAttribute('aria-label', open ? 'Close the menu' : 'Menu');
+    document.body.classList.toggle('menu-open', open);
   };
   if (menuBtn) {
     menuBtn.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
@@ -22,7 +23,7 @@
   };
   if (sub) $('.sub-btn', sub).addEventListener('click', () => setSub(!sub.classList.contains('open')));
   document.addEventListener('click', e => {
-    if (e.target.closest('.site-head')) return;
+    if (e.target.closest('.site-head') && !e.target.closest('.veil')) return;
     if (menuBtn) setMenu(false);
     if (sub) setSub(false);
   });
@@ -31,6 +32,62 @@
     if (nav && nav.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
     if (sub && sub.classList.contains('open')) { setSub(false); $('.sub-btn', sub).focus(); }
   });
+
+  /* ===== Home photos ===== */
+  const hero = $('.hero');
+  if (hero) {
+    const slides = $$('.slide', hero);
+    const picks = $$('.pick button', hero);
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let at = 0;
+    let timer;
+    const show = n => {
+      at = (n + slides.length) % slides.length;
+      slides.forEach((s, i) => { s.classList.toggle('on', i === at); s.inert = i !== at; });
+      picks.forEach((b, i) => i === at ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+    };
+    const stop = () => { clearInterval(timer); hero.classList.remove('play'); };
+    const play = () => {
+      stop();
+      if (calm) return;
+      hero.classList.add('play');
+      timer = setInterval(() => { if (!document.hidden) show(at + 1); }, 7000);
+    };
+    picks.forEach((b, i) => b.addEventListener('click', () => { stop(); show(i); }));
+    hero.addEventListener('focusin', stop);
+    let x0;
+    hero.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
+    hero.addEventListener('touchend', e => {
+      const d = e.changedTouches[0].clientX - x0;
+      if (Math.abs(d) > 45) { stop(); show(at + (d < 0 ? 1 : -1)); }
+    });
+    play();
+  }
+
+  /* ===== Farmer quotes ===== */
+  const says = $('.says');
+  if (says) {
+    const step = d => {
+      const w = says.firstElementChild.getBoundingClientRect().width + 20;
+      const end = says.scrollLeft + says.clientWidth >= says.scrollWidth - 8;
+      if (d > 0 && end) says.scrollTo({ left: 0, behavior: 'smooth' });
+      else if (d < 0 && says.scrollLeft < 8) says.scrollTo({ left: says.scrollWidth, behavior: 'smooth' });
+      else says.scrollBy({ left: d * w, behavior: 'smooth' });
+    };
+    let auto;
+    const halt = () => clearInterval(auto);
+    const [prev, next] = $$('.arrows button');
+    prev.addEventListener('click', () => { halt(); step(-1); });
+    next.addEventListener('click', () => { halt(); step(1); });
+    ['pointerdown', 'wheel', 'focusin', 'mouseenter', 'touchstart'].forEach(t => says.addEventListener(t, halt, { passive: true }));
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      new IntersectionObserver(([e], o) => {
+        if (!e.isIntersecting) return;
+        o.disconnect();
+        auto = setInterval(() => { if (!document.hidden) step(1); }, 6500);
+      }, { threshold: .5 }).observe(says);
+    }
+  }
 
   /* ===== Message box ===== */
   const showMessage = (title, text) => {
